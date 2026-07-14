@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Luxury beauty salon & day spa</title>
+<style>
+    .redbox {
+        width: 100%;
+        height: 650px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .redbox {
+            flex-direction: column;
+            height: 1200px;
+        }
+    }
+    .greybox {
+        width: 45%;
+        height: 550px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        font-size: 40px;
+        font-weight: 900;
+        flex-direction: column;
+    }
+    .greybox h1 {
+        padding: 0px;
+        margin: 0px;
+    }
+    .greybox h5 {
+        padding: 0px;
+        margin: 10px;
+    }
+    .greybox h6 {
+        margin: 1px;
+    }
+    @media (max-width:600px) {
+        .greybox {
+            width: 100%;
+        }
+    }
+    .graybox {
+        width: 45%;
+        height: 500px;
+        background: gray;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image:url(Pic1.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .graybox {
+            width: 100%;
+        }
+    }
+    .mediumspringgreenbox {
+        width: 97%;
+        height: 480px;
+        background: mediumspringgreen;
+        border: 1px solid #fff;
+        background-image:url(Pic1.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .tanbox {
+        width: 100%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    @media (max-width:600px) {
+        .tanbox {
+            height: 700px;
+        }
+    }
+    .turquoisebox {
+        width: 90%;
+        height: 350px;
+        background: turquoise;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image:url(Pic2.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .turquoisebox {
+            height: 620px;
+        }
+    }
+    .tealbox {
+        width: 98%;
+        height: 330px;
+        background: teal;
+        border: 1px solid #fff;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-image:url(Pic2.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .tealbox {
+            flex-direction: column;
+            height: 600px;
+        }
+    }
+    .aquamarinebox {
+        width: 45%;
+        height: 300px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 25px;
+        font-weight: 900;
+    }
+    .aquamarinebox h1 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .aquamarinebox {
+            width: 90%;
+            font-size: 25px;
+        }
+    }
+    .aquabox {
+        width: 45%;
+        height: 300px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-family: 'Poppins', sans-serif;
+    }
+    .aquabox h3 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .aquabox {
+            width: 90%;
+        }
+    }
+    .greenbox {
+        width: 100%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .greenbox {
+            flex-direction: column;
+            height: 1000px;
+        }
+    }
+    .greenyellowbox {
+        width: 40%;
+        height: 400px;
+        background: greenyellow;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image:url(Pic3.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .greenyellowbox {
+            width: 100%;            
+        }
+    }
+    .lightgreenbox {
+        width: 97%;
+        height: 380px;
+        background: lightgreen;
+        border: 1px solid #fff;
+        background-image:url(Pic3.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .yellowgreenbox {
+        width: 52%;
+        height: 400px;
+        background: transparent;
+        font-size: 20px;
+        font-weight: 900;
+        font-family: 'Poppins',sans-serif;
+    }
+    .yellowgreenbox h5 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .yellowgreenbox {
+            width: 100%;
+        }
+    }
+    .navybox {
+        width: 100%;
+        height: 400px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .purplebox {
+        width: 60%;
+        height: 300px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid maroon;
+    }
+
+    @media (max-width:600px) {
+        .purplebox {
+            width: 100%;
+            height: 350px;
+        }
+    }
+    .maroonbox {
+        width: 97%;
+        height: 280px;
+        background: #A67B73;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 18px;
+        font-family: 'Poppins', sans-serif;
+    }
+    .maroonbox h4 {
+        padding: 0px;
+        margin: 0px;
+    }
+    .maroonbox h3 h4{
+        padding: 0px;
+        margin: 0px;
+    }
+    .maroonbox {
+        padding: 10px;
+    }
+
+    @media (max-width:600px) {
+        .maroonbox {
+            width: 97%;
+            height: 330px;
+        }
+    }
+    .lightbluebox {
+        width: 100%;
+        height: 200px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .darkbluebox {
+        width: 30%;
+        height: 150px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+    }
+
+    @media (max-width:600px) {
+        .darkbluebox {
+            font-size: 15px;
+        }
+    }
+    .darkcyanbox {
+        width: 45%;
+        height: 150px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-family: 'Poppins',sans-serif;
+    }
+    .darkcyanbox h4 {
+         padding: 3px;
+         margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .darkcyanbox {
+            font-size: 15px;
+            width: 55%;
+        }
+    }
+    .lightcoralbox {
+        width: 100%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .lightcoralbox {
+            flex-direction: column;
+            height: 800px;
+        }
+    }
+    .dimgreybox { 
+        width: 40%;
+        height: 400px;
+        background: transparent;
+        font-size: 20px;
+    }
+    .dimgreybox h4 {
+        padding: 0px;
+        margin: 5px;
+    }
+
+    @media (max-width:600px) {
+        .dimgreybox {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    .darkgoldenrodbox {
+        width: 40%;
+        height: 400px;
+        background: darkgoldenrod;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-image:url(Pic4.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .darkgoldenrodbox {
+            width: 100%;
+        }
+    }
+    .lemonchiffonbox {
+        width: 97%;
+        height: 380px;
+        background: rgb(5, 5, 4);
+        border: 1px solid #fff; 
+        background-image:url(Pic4.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;  
+    }
+    .darkredbox {
+        width: 100%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .darkredbox {
+            flex-direction: column;
+            height: 1000px;
+        }
+    }
+    .powderbluebox {
+        width: 40%;
+        height: 400px;
+        background: powderblue;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-image:url(Pic5.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .powderbluebox {
+            width: 100%;
+        }
+    }
+    .darkslatebluebox {
+        width: 40%;
+        height: 400px;
+        background: transparent;
+        font-size: 20px;
+    }
+    .darkslatebluebox h4 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .darkslatebluebox {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    .salmonbox {
+        width: 97%;
+        height: 380px;
+        background: salmon;
+        border: 1px solid #fff; 
+        background-image:url(Pic5.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;  
+    }
+    .perubox {
+        width: 100%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .perubox {
+            flex-direction: column;
+            height: 1000px;
+        }
+    }
+    .slatebluebox {
+        width: 40%;
+        height: 400px;
+        background: transparent;
+        font-size: 20px;
+    }
+
+    @media (max-width:600px) {
+        .slatebluebox {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    .slatebluebox h4 {
+        padding: 0px;
+        margin: 0px;
+    }
+    .khakibox {
+        width: 40%;
+        height: 400px;
+        background: khaki;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-image:url(Pic6.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .khakibox {
+            width: 600px;
+        }
+    }
+    .darkmagentabox {
+        width: 97%;
+        height: 380px;
+        background: darkmagenta;
+        border: 1px solid #fff;  
+        background-image:url(Pic6.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover; 
+    }
+    .indigobox {
+        width: 100%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .indigobox {
+            flex-direction: column;
+            height: 1000px;
+        }
+    }
+    .lawngreenbox {
+        width: 40%;
+        height: 400px;
+        background: lawngreen;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-image:url(Pic7.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .lawngreenbox {
+            width: 100%;
+        }
+    }
+    .fuchsiabox {
+        width: 97%;
+        height: 380px;
+        background: fuchsia;
+        border: 1px solid #fff;   
+        background-image:url(Pic7.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .burlywoodbox {
+        width: 40%;
+        height: 400px;
+        background: transparent;
+        font-size: 20px;
+    }
+    .burlywoodbox h4 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .burlywoodbox {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    .indianredbox {
+        width: 100%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .indianredbox {
+            flex-direction: column;
+            height: 1000px;
+        }
+    }
+    .thistlebox {
+        width: 40%;
+        height: 400px;
+        background: transparent;
+        font-size: 20px;
+    }
+    .thistlebox h4 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .thistlebox {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    .steelbluebox {
+        width: 40%;
+        height: 400px;
+        background: steelblue;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-image:url(Pic8.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .steelbluebox {
+            width: 100%;
+        }
+    }
+    .firebrickbox {
+        width: 97%;
+        height: 380px;
+        background: firebrick;
+        border: 1px solid #fff;   
+        background-image:url(Pic8.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .orchidbox {
+        width: 100%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .orchidbox {
+            flex-direction: column;
+            height: 1000px;
+        }
+    }
+    .olivebox {
+        width: 40%;
+        height: 400px;
+        background: olive;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-image:url(Pic9.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .olivebox {
+            width: 100%;
+        }
+    }
+    .violetbox {
+        width: 40%;
+        height: 400px;
+        background: transparent;
+        font-size: 20px;
+    }
+    .violetbox h4 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+          .violetbox {
+            width: 100%;
+            text-align: center;
+          }
+    }
+    .palegreenbox {
+        width: 97%;
+        height: 380px;
+        background: palegreen;
+        border: 1px solid #fff;   
+        background-image:url(Pic9.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .goldbox {
+        width: 100%;
+        height: 550px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .goldbox {
+            flex-direction: column;
+            height: 1000px;
+        }
+    }
+    .orangeredbox {
+        width: 40%;
+        height: 500px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 20px;
+    }
+    .orangeredbox h4 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .orangeredbox {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    .lightpinkbox {
+        width: 40%;
+        height: 550px;
+        background: lightpink;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image:url(Pic10.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @media (max-width:600px) {
+        .lightpinkbox {
+            width: 100%;
+        }
+    }
+    .plumbox {
+        width: 97%;
+        height: 530px;
+        background: plum;
+        border: 1px solid #fff;
+        background-image:url(Pic10.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .blackbox {
+        width: 100%;
+        height: 550px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    @media (max-width:600px) {
+        .blackbox {
+            height: 900px;
+        }
+    }
+    .papayawhipbox {
+        width: 100%;
+        height: 350px;
+        background: #A67B73;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    @media (max-width:600px) {
+        .papayawhipbox {
+            height: 700px;
+        }
+    }
+    .oldlacebox {
+        width: 98%;
+        height: 330px;
+        background: #A67B73;
+        border: 1px solid #fff;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .oldlacebox {
+            height: 680px;
+            flex-direction: column;
+        }
+    }
+    .darkvioletbox {
+        width: 45%;
+        height: 300px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 20px;
+    }
+    .darkvioletbox h1 {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .darkvioletbox {
+            width: 90%;
+            font-size: 25px;
+        }
+    }
+    .olivedrabbox {
+        width: 20%;
+        height: 200px;
+        background: #fff;
+        border-radius: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    @media (max-width:600px) {
+        .olivedrabbox {
+            width: 40%;
+        }
+    }
+    .floralwhitebox {
+        width: 100%;
+        height: 200px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        font-size: 25px;
+    }
+
+    @media (max-width:600px) {
+        .floralwhitebox {
+            font-size: 10px;
+        }
+    }
+    button {
+        background: #A67B73;
+        color: #fff;
+        border: 1px solid #A67B73;
+        padding: 15px 15px;
+        cursor: pointer;
+    }
+    .skybluebox {
+        width: 100%;
+        height: 300px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+    .limebox {
+        width: 30%;
+        height: 280px;
+        background: lime;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image:url(Pic11.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .midnightbluebox {
+        width: 96%;
+        height: 260px;
+        background: midnightblue;
+        border: 1px solid #fff;
+        background-image:url(Pic11.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .lightsalmonbox {
+        width: 30%;
+        height: 280px;
+        background: lightsalmon;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image:url(Pic12.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .brownbox {
+        width: 96%;
+        height: 260px;
+        background: brown;
+        border: 1px solid #fff;
+        background-image:url(Pic12.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .chartreusebox {
+        width: 30%;
+        height: 280px;
+        background: chartreuse;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image:url(Pic13.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .coralbox {
+        width: 96%;
+        height: 260px;
+        background: coral;
+        border: 1px solid #fff;
+        background-image:url(Pic13.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .dodgerbluebox {
+        width: 100%;
+        height: 300px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+        .dodgerbluebox {
+            flex-direction: column;
+            height: 1200px;
+        }
+    }
+    .hotpinkbox {
+        width: 30%;
+        height: 300px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 16px;
+        font-family: 'Poppins',sans-serif;
+    }
+
+    @media (max-width:600px) {
+        .hotpinkbox {
+            width: 100%;
+            font-size: 20px;
+        }
+        .hotpinkbox {
+            padding: 10px;
+        }
+    }
+    .lightpinkbox h2,h4,h5 {
+        padding: 10px;
+        margin: 10px;
+    }
+    .mediumorchidbox {
+        width: 100%;
+        height: 450px;
+        background: #F5F5DC;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    @media (max-width:600px) {
+       .mediumorchidbox {
+        flex-direction: column;
+        height: 1900px;
+       }
+    }
+    .rosybrownbox {
+        width: 13%;
+        height: 400px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 15px;
+        font-family: 'Poppins',sans-serif;
+    }
+    .rosybrownbox {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    @media (max-width:600px) {
+        .rosybrownbox {
+            width: 100%;
+            font-size: 20px;
+        }
+    }
+    .wheatbox {
+        width: 20%;
+        height: 400px;
+        background: transparent;
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 15px;
+        font-family: 'Poppins',sans-serif;
+    }
+
+    @media (max-width:600px) {
+        .wheatbox {
+            width: 100%;
+            font-size: 20px;
+        }
+    }
+    .bluebox {
+        width: 100%;
+        height: 100px;
+        background: #A67B73;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        font-size: 20px;
+    }
+
+    @media (max-width:600px) {
+        .bluebox {
+            flex-direction: column;
+            height: 300px;
+            font-size: 25px;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="redbox">
+        <div class="greybox">
+            <h6 style="color: black;">_____ Visage Salon & Day Spa</h6>
+            <h1 style="color: black;">Luxury beauty</h1>
+            <h1 style="color: black;">salon & day spa</h1>
+            <h6 style="color: black;">Relax your body, recharge your spirit,</h6>
+            <h5 style="color: black;">and renew your energy.</h5>
+            <h5 style="color: black;">› Book Online</h5>
+        </div>
+        <div class="graybox">
+            <div class="mediumspringgreenbox"></div>
+        </div>
+    </div>
+    <div class="tanbox">
+        <div class="turquoisebox">
+            <div class="tealbox">
+                <div class="aquamarinebox">
+                    <h1 style="color: white;">Indulge in a relaxing</h1>
+                    <h1 style="color: white;">Visage massage</h1>
+                    <h1 style="color: white;">experience!</h1>
+                </div>
+                <div class="aquabox">
+                    <h4 style="color: white;">_____</h4>
+                    <h3 style="color: white;">We offer Swedish massage, hot stone massage,</h3>
+                    <h3 style="color: white;">deep tissue massage, and many more!</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="greenbox">
+        <div class="greenyellowbox">
+            <div class="lightgreenbox"></div>
+        </div>
+        <div class="yellowgreenbox">
+            <h6 style="color: black;">About Visage _____</h6>
+            <h1 style="color: black;">One stop Salon & Spa</h1>
+            <h5 style="color: black;">Welcome to Visage Salon & Day Spa, a luxurious respite from
+                everyday</h5>
+            <h5 style="color: black;">stress. Refreshing body treatments and wellness experts 
+                will help you feel</h5>
+            <h5 style="color: black;">great and look your best. in this serene environment,
+                you can relax your</h5>
+            <h5 style="color: black;">body, recharge your spirit and and renew your energy. 
+                Everything Visage Salon</h5>
+            <h5 style="color: black;"> & Day Spa has to offer matches the quality of a fine resort
+                and is </h5>
+            <h5 style="color: black;">recognized as being one of the best Day Spas in Houston.</h5>
+            <h3 style="color: black;">> Learn more about us</h3>
+        </div>
+    </div>
+    <div class="navybox">
+        <div class="purplebox">
+            <div class="maroonbox">
+                <h4 style="color: white;">"i had the most wonderful experience getting my 
+                    manicure & pedicure done</h4>
+                <h4 style="color: white;">with Amanda. She made me feel relaxed and comfortable
+                    and was very caring</h4>
+                <h4 style="color: white;">about what i liked and showed what shapes look good on 
+                    my small hands. i will </h4>
+                <h4 style="color: white;">definately come back and tell my family & friends about 
+                    my experience here.</h4>
+                <h4 style="color: white;">Thank you".</h4>
+                <h3 style="color: white;">____</h3>
+                <h2 style="color: white;">Sharon H.</h2>
+            </div>
+        </div>
+    </div>
+    <div class="lightbluebox">
+        <div class="darkbluebox">
+            <h1 style="color: black;">What we do ______</h1>
+        </div>
+        <div class="darkcyanbox">
+            <h4 style="color: black;">Visage is your go-to destination for all your beauty 
+                needs.</h4>
+            <h4 style="color: black;">Wheather you need a simple hair trim, or brider makeup 
+                for</h4>
+            <h4 style="color: black;">your wedding, we are here to exceed your expectations.</h4>
+        </div>
+    </div>
+    <div class="lightcoralbox">
+        <div class="dimgreybox">
+            <h1 style="color: black;">Hair ›</h1>
+            <h4 style="color: black;">Whether you just need a trim, or want to look</h4>
+            <h4 style="color: black;">pristine for the big day, you can count on Visage.</h4>
+            <h5 style="color: black;">● Women's & Men's Cuts</h5>
+            <h5 style="color: black;">● Highlights, Balayage, Ombre & Color</h5>
+            <h5 style="color: black;">● Styling & Up-dos</h5>
+        </div>
+        <div class="darkgoldenrodbox">
+            <div class="lemonchiffonbox"></div>
+        </div>
+    </div>
+    <div class="darkredbox">
+        <div class="powderbluebox">
+            <div class="salmonbox"></div>
+        </div>
+        <div class="darkslatebluebox">
+            <h1 style="color: black;">Nails ›</h1>
+            <h4 style="color: black;">Nothing makes you feel prettier, or puts the</h4>
+            <h4 style="color: black;">perfect final touch on your beautiful look. Call us</h4>
+            <h4 style="color: black;">today!</h4>
+            <h5 style="color: black;">● Manicure</h5>
+            <h5 style="color: black;">● Predicure</h5>
+            <h5 style="color: black;">● Message</h5>
+        </div>
+    </div>
+    <div class="perubox">
+        <div class="slatebluebox">
+            <h1 style="color: black;">Skin & Face ›</h1>
+            <h4 style="color: black;">Glo-Therapeutic skincare products offer a</h4>
+            <h4 style="color: black;">revolutional breakthrough in skincare and</h4>
+            <h4 style="color: black;">chemical exfoliation treatment.</h4>
+            <h5 style="color: black;">● Facials</h5>
+            <h5 style="color: black;">● Microdermabrasion</h5>
+            <h5 style="color: black;">● Luxury Packages</h5>
+        </div>
+        <div class="khakibox">
+            <div class="darkmagentabox"></div>
+        </div>
+    </div>
+    <div class="indigobox">
+        <div class="lawngreenbox">
+            <div class="fuchsiabox"></div>
+        </div>
+        <div class="burlywoodbox">
+            <h1 style="color: black;">Makeup ›</h1>
+            <h4 style="color: black;">Whether you're modeling for a magazine, trying</h4>
+            <h4 style="color: black;">the knot, or earning that awesome degree, our</h4>
+            <h4 style="color: black;">makeup artists are yours.</h4>
+            <h5 style="color: black;">● Weddings</h5>
+            <h5 style="color: black;">● Prom</h5>
+            <h5 style="color: black;">● Special Occasions</h5>
+        </div>
+    </div>
+    <div class="indianredbox">
+        <div class="thistlebox">
+            <h1 style="color: black;">Massage & Body ›</h1>
+            <h4 style="color: black;">Our massage therapist are experienced & our</h4>
+            <h4 style="color: black;">treatments are developed with care to improve</h4>
+            <h4 style="color: black;">your body's condition and promote relaxation</h4>
+            <h4 style="color: black;">and wellness.</h4>
+            <h5 style="color: black;">● Hot Stone & Deep Tissue</h5>
+            <h5 style="color: black;">● Aromatherapy</h5>
+            <h5 style="color: black;">● We offer Prenatall</h5>
+        </div>
+        <div class="steelbluebox">
+            <div class="firebrickbox"></div>
+        </div>
+    </div>
+    <div class="orchidbox">
+        <div class="olivebox">
+            <div class="palegreenbox"></div>
+        </div>
+        <div class="violetbox">
+            <h1 style="color: black;">Waxing ›</h1>
+            <h4 style="color: black;">Archieve the smooth, sexy, beach-ready look you</h4>
+            <h4 style="color: black;">long for, Feel self-confident with kissably soft</h4>
+            <h4 style="color: black;">and perfectly smooth skin.</h4>
+            <h5 style="color: black;">● Face Waxing</h5>
+            <h5 style="color: black;">● Body Waxing</h5>
+            <h5 style="color: black;">● Beach Beautiful!</h5>
+        </div>
+    </div>
+    <div class="goldbox">
+        <div class="orangeredbox">
+            <h5 style="color: black;">_______ Give a gift</h5>
+            <h1 style="color: black;">Shop Luxury spa gifts ›</h1>
+            <h4 style="color: black;">Whether given as a gift to a special someone, or as a</h4>
+            <h4 style="color: black;">luxurious mini-retreat for yourself, Visage Salon & Day Spa</h4>
+            <h4 style="color: black;">gift cards are just a click away.</h4>
+            <h3 style="color: black;">› Shop</h3>
+        </div>
+        <div class="lightpinkbox">
+            <div class="plumbox"></div>
+        </div>
+    </div>
+    <div class="blackbox">
+        <div class="papayawhipbox">
+            <div class="oldlacebox">
+                <div class="darkvioletbox">
+                    <h1 style="color: white;">Make an appointment today</h1>
+                    <h1 style="color: white;">____</h1>
+                    <h4 style="color: white;">Relax your body, recharge your spirit, and renew 
+                        your energy.</h4>
+                </div>
+                <div class="olivedrabbox">
+                    <h1 style="color: #A67B73;">Book online</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="floralwhitebox">
+        <h1 style="color: black;">Posts & tips</h1>
+        ________________________________________________________
+        <button>Browse all posts</button>
+    </div>
+    <div class="skybluebox">
+        <div class="limebox">
+            <div class="midnightbluebox"></div>
+        </div>
+        <div class="lightsalmonbox">
+            <div class="brownbox"></div>
+        </div>
+        <div class="chartreusebox">
+            <div class="coralbox"></div>
+        </div>
+    </div>
+    <div class="dodgerbluebox">
+        <div class="hotpinkbox">
+            <h5 style="color: black;">___ July 22,2016</h5>
+            <h2 style="color: black;">Check out our 2022 Beauty Specials</h2>
+            <h4 style="color: black;">By: Lee Pham</h4>
+            <h4 style="color: black;">Specials  NailCare</h4>
+        </div>
+        <div class="hotpinkbox">
+            <h5 style="color: black;">___ July 29,2016</h5>
+            <h2 style="color: black;">10 Foods that boost beauty for hair,skin,nails,&more!</h2>
+            <h4 style="color: black;">By: Lee Pham</h4>
+            <h4 style="color: black;">HairCare  NailCare SkinCare</h4>
+        </div>
+        <div class="hotpinkbox">
+            <h5 style="color: black;">___ July 28,2016</h5>
+            <h2 style="color: black;">Dry flaky skin? Exfoliate, hydrate,&strengthen with GLO</h2>
+            <h4 style="color: black;">By: Lee Pham</h4>
+            <h4 style="color: black;">SkinCare Products HealthyLiving</h4>
+        </div>
+    </div>
+    <div class="mediumorchidbox">
+        <div class="rosybrownbox">
+            <h4 style="color: black;">Services</h4>
+            <h6 style="color: black;">____</h6>
+            <h5 style="color: black;">Hair</h5>
+            <h5 style="color: black;">Nails</h5>
+            <h5 style="color: black;">Skin & Face</h5>
+            <h5 style="color: black;">Makeup</h5>
+            <h5 style="color: black;">Massage & Body</h5>
+            <h5 style="color: black;">Waxing</h5>
+        </div>
+        <div class="rosybrownbox">
+            <h4 style="color: black;">Company</h4>
+            <h6 style="color: black;">____</h6>
+            <h5 style="color: black;">About</h5>
+            <h5 style="color: black;">Galleries</h5>
+            <h5 style="color: black;">Shop</h5>
+            <h5 style="color: black;">Blog</h5>
+            <h5 style="color: black;">Contact</h5>
+        </div>
+        <div class="wheatbox">
+            <h4 style="color: black;">Location(s)</h4>
+            <h6 style="color: black;">____</h6>
+            <h4 style="color: black;">Lakewood</h4>
+            <h4 style="color: black;">11910 Louetta Road</h4>
+            <h4 style="color: black;">Houston, TX 77070</h4>
+            <h4 style="color: black;">281-379-1779</h4>
+            <h4 style="color: #A67B73;">View all info</h4>
+        </div>
+        <div class="wheatbox">
+            <h4 style="color: black;">Coming soon - Cypress</h4>
+            <h4 style="color: black;">17820 West Rd</h4>
+            <h4 style="color: black;">Houston, Tx 77095</h4>
+            <h4 style="color: #A67B73;">View all info</h4>
+        </div>
+    </div>
+    <div class="bluebox">
+        <h1 style="color: white;">VISAGE</h1>
+        <h6 style="color: white;">©Visage Salon & Day Spa 2026. All rights reserved.</h6>
+        <h5 style="color: white;">Site by ■</h5>
+    </div>
+</body>
+</html>
